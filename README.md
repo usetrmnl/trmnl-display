@@ -37,12 +37,15 @@ trmnl_display application, you'll see a menu and prompt:
 Select your display device:
   1) framebuffer (HDMI/LCD)
   2) Waveshare SPI e-paper HAT
-  3) Pimoroni Inky Impression Spectra 7.3
-  4) Pimoroni Inky Impression Spectra 13.3
-  5) Waveshare IT8951 7.8 or 10.3 1872x1440
+  3) Pimoroni Inky Impression Spectra 4.0
+  4) Pimoroni Inky Impression Spectra 7.3
+  5) Pimoroni Inky Impression Spectra 13.3
+  6) Waveshare IT8951 7.8 or 10.3 1872x1440
+  7) Waveshare 7.3 Spectra6 800x480
+  8) Waveshare 2.13 B/W 250x122
 ```
   
-Input a value (number 1-5), then press enter. Next you'll be asked to enter your Device API key. If you're using TRMNL's native application, visit [https://trmnl.com/devices/current/edit](https://trmnl.com/devices/current/developer/edit) to find it.
+Input a value (number 1-8), then press enter. Next you'll be asked to enter your Device API key. If you're using TRMNL's native application, visit [https://trmnl.com/devices/current/edit](https://trmnl.com/devices/current/developer/edit) to find it.
 
 If you're using a [BYOS solution](https://docs.trmnl.com/go/diy/byos), find your API key from that implementation's settings screen. You will also need to change the `base_url` to point to your server. See **Configuration** for more details.
 
